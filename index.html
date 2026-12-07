@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>최주연 · 포트폴리오</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: 'Pretendard Variable', Pretendard, sans-serif; color: #16222e; word-break: keep-all;
+    background: radial-gradient(1200px 800px at 70% 10%, #fff, #dfe8f0); }
+  main { width: min(1040px, 92vw); padding: 48px 0; }
+  .k { font: 700 15px/1 'Barlow Condensed', sans-serif; letter-spacing: .2em; color: #7f92a5; }
+  h1 { margin: 16px 0 10px; font-size: clamp(30px, 4vw, 48px); letter-spacing: -.04em; }
+  p { margin: 0; color: #45586b; line-height: 1.6; }
+  .grid { margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  a.card { display: block; padding: 32px; border-radius: 26px; background: #fff; text-decoration: none; color: inherit;
+    box-shadow: 0 34px 60px -40px rgba(30, 80, 130, .5), 0 2px 8px rgba(30, 80, 130, .06); transition: transform .3s; }
+  a.card:hover { transform: translateY(-6px); }
+  .card .k { color: var(--c); }
+  .card h2 { margin: 12px 0 10px; font-size: 28px; letter-spacing: -.03em; }
+  .card .go { margin-top: 20px; font-weight: 700; color: var(--c); }
+  .fe { --c: oklch(0.52 0.15 240); }
+  .pm { --c: oklch(0.5 0.17 292); }
+  footer { margin-top: 28px; font-size: 14px; color: #7f92a5; }
+</style>
+</head>
+<body>
+<main>
+  <div class="k">PORTFOLIO · CHOI JUYEON</div>
+  <h1>최주연 포트폴리오</h1>
+  <p>같은 프로젝트를 두 직무의 관점으로 정리했습니다. 보고 싶은 버전을 골라 주세요.</p>
+  <div class="grid">
+    <a class="card fe" href="fe.html"><div class="k">FRONTEND DEVELOPER</div><h2>프론트엔드 개발자</h2>
+      <p>설계한 화면을 서버까지 이어, 끝까지 동작하게 만든 과정과 기술 선택을 담았습니다.</p><div class="go">FE 버전 보기 →</div></a>
+    <a class="card pm" href="pm.html"><div class="k">PRODUCT MANAGER · UX</div><h2>PM · UX</h2>
+      <p>근거가 닿는 범위를 정하고, 직접 만든 화면으로 끝까지 동작시킨 결정과 검증을 담았습니다.</p><div class="go">PM 버전 보기 →</div></a>
+  </div>
+  <footer>← → 키 또는 휠로 넘기고, T로 목차, F로 전체 화면을 엽니다.</footer>
+</main>
+</body>
+</html>
